@@ -1,0 +1,1 @@
+Developed a full-stack trading platform using React, Node.js, and MongoDB with secure JWT authentication. Features an interactive dashboard to track holdings and positions, real-time updates after trades, and live stock insights displayed through charts and graphs.
